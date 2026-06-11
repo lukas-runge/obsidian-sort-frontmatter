@@ -53,7 +53,7 @@
 		"dev": "tsx ./esbuild.config.ts",
 		"dev:live": "tsx ./esbuild.config.ts livedev",
 		"tsx": "tsx",
-		"preversion": "node ./version-bump.mjs"
+		"version": "node ./version-bump.mjs && git add manifest.json versions.json"
 	},
 	"version": "1.0.25",
 	"dependencies": {
